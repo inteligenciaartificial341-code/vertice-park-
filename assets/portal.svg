@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1800 1000">
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#070b19"/><stop offset="1" stop-color="#11142b"/></linearGradient>
+ <linearGradient id="arch" x2="1" y2="1"><stop stop-color="#0ea5ff"/><stop offset=".5" stop-color="#8b5cf6"/><stop offset="1" stop-color="#19c7ff"/></linearGradient>
+ <radialGradient id="planet"><stop stop-color="#dceaff"/><stop offset=".55" stop-color="#7186bb"/><stop offset="1" stop-color="#202d52"/></radialGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="16" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <linearGradient id="floor" x2="0" y2="1"><stop stop-color="#152448" stop-opacity=".15"/><stop offset="1" stop-color="#02040a"/></linearGradient>
+</defs>
+<rect width="1800" height="1000" fill="url(#sky)"/>
+<circle cx="900" cy="175" r="190" fill="url(#planet)" opacity=".75"/>
+<path d="M0 370 Q300 230 550 380 T1100 350 T1800 300 V1000 H0Z" fill="#0a1225"/>
+<g fill="none" stroke="#405a94" opacity=".35"><path d="M0 260L1800 80M0 330L1800 150M0 410L1800 230"/></g>
+<g filter="url(#glow)" fill="none" stroke="url(#arch)" stroke-width="16" stroke-linejoin="round">
+ <path d="M450 830V370Q450 180 650 180H1150Q1350 180 1350 370V830"/>
+ <path d="M550 830V390Q550 275 680 275H1120Q1250 275 1250 390V830" stroke-width="9"/>
+ <path d="M650 830V420Q650 360 720 360H1080Q1150 360 1150 420V830" stroke-width="6"/>
+</g>
+<path d="M0 720L1800 720V1000H0Z" fill="url(#floor)"/>
+<g stroke="#0ea5ff" stroke-width="3" opacity=".7"><path d="M0 830L900 650L1800 830M0 900L900 670L1800 900M0 970L900 690L1800 970"/></g>
+<g fill="none" stroke="#8b5cf6" stroke-width="8" filter="url(#glow)" opacity=".9"><path d="M40 530Q150 300 270 530T500 530"/><path d="M1300 500Q1420 260 1540 500T1770 500"/></g>
+<g fill="#d8eaff" opacity=".8"><circle cx="150" cy="110" r="2"/><circle cx="330" cy="190" r="3"/><circle cx="1480" cy="110" r="2"/><circle cx="1650" cy="210" r="3"/><circle cx="1200" cy="65" r="2"/><circle cx="560" cy="80" r="2"/></g>
+<g fill="#0a1020" stroke="#22385f" stroke-width="3"><path d="M0 650V520L70 490V650ZM1700 650V480L1770 520V650Z"/></g>
+<g fill="#09101d"><circle cx="830" cy="760" r="16"/><path d="M816 778h28l14 82h-56z"/><circle cx="900" cy="780" r="13"/><path d="M888 794h24l12 65h-48z"/><circle cx="955" cy="765" r="15"/><path d="M942 782h26l14 78h-54z"/></g>
+</svg>
