@@ -16,7 +16,7 @@ Concluir somente a página inicial do livro digital do Vértice Park. Nenhuma p�
 |---|---|---|---|
 | 0 | Conferência documental | Concluída nesta revisão | Livro Mestre criado; PLANO alinhado; nomes e relações registrados; pendências explícitas |
 | 1 | Direção visual da home | Concluída | Direção cinematográfica aplicada; portal monumental existente tratado como cena central; paleta e hierarquia alinhadas ao Livro Mestre |
-| 2 | Hero / portal monumental | Implementação inicial concluída; revisão visual pendente | Cena panorâmica, camadas de luz, movimento sutil, escala humana, título e CTAs; falta validar em navegador real e ajustar com capturas |
+| 2 | Hero / portal monumental | Cena monumental vetorial criada e publicada; revisão visual pendente | Ilustração panorâmica monumental em SVG, portal dimensional em camadas, atmosfera cósmica, arquitetura, escala humana e reflexos; validar em navegador real e ajustar com capturas |
 | 3 | Manifesto e transição | Implementada; revisão visual pendente | Mensagem fiel ao Livro Mestre; animação de entrada respeita movimento reduzido; validar ritmo e leitura no celular |
 | 4 | Cinco mundos | Implementada em estrutura inicial; revisão visual pendente | Cinco territórios apresentados com identidades cromáticas distintas; conferir composição e responsividade |
 | 5 | Encerramento e navegação | Pendente | Navegação funcional, chamada final e rodapé; conceito identificado como em desenvolvimento |
