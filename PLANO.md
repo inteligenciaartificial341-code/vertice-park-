@@ -16,9 +16,9 @@ Concluir somente a página inicial do livro digital do Vértice Park. Nenhuma p�
 |---|---|---|---|
 | 0 | Conferência documental | Concluída nesta revisão | Livro Mestre criado; PLANO alinhado; nomes e relações registrados; pendências explícitas |
 | 1 | Direção visual da home | Concluída | Direção cinematográfica aplicada; portal monumental existente tratado como cena central; paleta e hierarquia alinhadas ao Livro Mestre |
-| 2 | Hero / portal monumental | Arte publicada; ajuste responsivo aplicado; revisão visual pendente | Ilustração panorâmica monumental em SVG, portal dimensional em camadas, atmosfera cósmica, arquitetura, escala humana e reflexos; composição adaptada para celular e desktop; validar em navegador real e ajustar com capturas |
+| 2 | Hero / portal monumental | Ajuste de enquadramento aplicado nesta rodada; revisão visual pendente | Ilustração panorâmica monumental em SVG, portal dimensional em camadas, atmosfera cósmica, arquitetura, escala humana e reflexos; composição adaptada para celular e desktop; validar em navegador real e ajustar com capturas |
 | 3 | Manifesto e transição | Implementada; revisão visual pendente | Mensagem fiel ao Livro Mestre; animação de entrada respeita movimento reduzido; validar ritmo e leitura no celular |
-| 4 | Cinco mundos | Cinco artes conceituais SVG publicadas e integradas; revisão visual pendente | Cada território possui ilustração própria, descrição acessível, identidade cromática e cartão responsivo; conferir composição e responsividade |
+| 4 | Cinco mundos | Cinco artes SVG redesenhadas com cenas mais elaboradas e integradas; revisão visual pendente | Cada território possui ilustração própria, descrição acessível, identidade cromática e cartão responsivo; conferir composição e responsividade |
 | 5 | Encerramento e navegação | Estrutura implementada; revisão visual pendente | Navegação funcional, chamada final e rodapé; conceito identificado como em desenvolvimento; validar fluxo e leitura em telas reais |
 | 6 | Revisão visual independente | Pendente | Revisor distinto do construtor; capturas 390×844 e 1440×900; problemas registrados e corrigidos; até 3 rodadas |
 | 7 | Pré-publicação | Pendente | Checklist de links, acessibilidade, SEO, segurança, peso e arquivos publicados |
@@ -57,6 +57,13 @@ Concluir somente a página inicial do livro digital do Vértice Park. Nenhuma p�
 - assets/ — imagens e ilustrações.
 - LIVRO-MESTRE.md — visão integral e memória conceitual.
 - PLANO.md — execução e aprovação por etapas.
+
+## Histórico da rodada 02 — 03/12/2026
+- Corrigidas sequências literais `\\n` que estavam aparecendo na página e invalidavam a sintaxe do JavaScript/CSS em pontos dos arquivos.
+- Removidos glifos decorativos redundantes dos cards dos mundos.
+- Reforçada a composição do hero no desktop e no mobile; o enquadramento ainda precisa ser conferido em navegador real.
+- Redesenhadas as cinco artes SVG para incluir elementos de cena mais específicos de cada mundo, mantendo-as como ilustrações conceituais (não fotografias nem instalações reais).
+- Revisão por capturas e aprovação do responsável continuam pendentes. Nenhuma página interna foi iniciada.
 
 ## Gate atual
 **Home em construção avançada: portal, manifesto, cinco mundos com artes conceituais próprias, encerramento, CSS responsivo e interações JavaScript publicados. Aguarda revisão visual em navegador real e aprovação do responsável. Nenhuma página interna foi iniciada.**
