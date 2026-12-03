@@ -1,50 +1,74 @@
 <!doctype html>
 <html lang="pt-BR">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#080a12">
-<meta name="description" content="Vértice Park — O inimaginável ganha vida. Atravesse o portal.">
-<title>VÉRTICE PARK — O Inimaginável Ganha Vida</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Montserrat:wght@500;600;700;800;900&display=swap" rel="stylesheet">
-<style>
-:root{--bg:#080a12;--ink:#f6f8ff;--muted:#aab5ca;--blue:#0ea5ff;--violet:#8b5cf6;--line:#ffffff20}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,Arial,sans-serif}a{color:inherit;text-decoration:none}.wrap{width:min(1220px,90vw);margin:auto}
-header{height:76px;position:absolute;z-index:5;inset:0 0 auto;border-bottom:1px solid #ffffff18;background:linear-gradient(#050711b8,transparent)}
-.nav{height:100%;display:flex;align-items:center;justify-content:space-between}.logo{font:900 1rem Montserrat;letter-spacing:.19em}.logo i{color:var(--blue);font-style:normal}.links{display:flex;gap:30px;color:#d5dcef;font-size:.78rem;letter-spacing:.12em;text-transform:uppercase}.links a{opacity:.8}.links a:hover{opacity:1;color:#78d2ff}
-.hero{min-height:790px;height:100svh;max-height:1100px;position:relative;display:flex;align-items:center;overflow:hidden;background:#070b18 url('assets/portal.svg') center 58%/cover no-repeat}
-.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#060914 0%,#060914e8 24%,#06091470 56%,#06091420 100%),linear-gradient(0deg,#080a12 0%,transparent 28%,#080a1260 100%)}
-.hero:after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 69% 48%,transparent 12%,#080a1230 58%,#080a12a8 100%);pointer-events:none}
-.hero-content{position:relative;z-index:1;padding-top:80px;max-width:1220px;width:90vw;margin:auto}
-.overline{font-size:.68rem;letter-spacing:.34em;text-transform:uppercase;color:#8bd6ff;font-weight:800}
-h1{font:900 clamp(3.5rem,9.4vw,8.6rem)/.88 Montserrat,sans-serif;letter-spacing:-.075em;margin:25px 0 18px;text-shadow:0 8px 45px #0008}
-h1 span{display:block;background:linear-gradient(100deg,#fff 12%,#9cddff 54%,#b59aff 95%);background-clip:text;-webkit-background-clip:text;color:transparent}
-.subtitle{font:700 clamp(.85rem,1.5vw,1.1rem) Montserrat;letter-spacing:.31em;text-transform:uppercase;color:#e4eaff}
-.hero-copy{max-width:510px;color:#c4cce0;font-size:1rem;line-height:1.8;margin:27px 0 34px}
-.actions{display:flex;gap:14px;align-items:center;flex-wrap:wrap}.primary{padding:15px 24px;border-radius:3px;background:linear-gradient(100deg,var(--blue),#5868ef 58%,var(--violet));font-size:.75rem;letter-spacing:.14em;font-weight:900;text-transform:uppercase;box-shadow:0 10px 40px #0ea5ff30}.secondary{padding:14px 20px;border:1px solid #ffffff65;border-radius:3px;font-size:.72rem;letter-spacing:.13em;text-transform:uppercase;font-weight:700;background:#080a1266}
-.side-label{position:absolute;z-index:2;right:4.8vw;bottom:90px;writing-mode:vertical-rl;color:#b5c4e1;font-size:.62rem;letter-spacing:.32em;text-transform:uppercase}
-.scroll{position:absolute;z-index:2;bottom:30px;left:5vw;color:#b7c5dc;font-size:.62rem;letter-spacing:.22em;text-transform:uppercase;display:flex;gap:12px;align-items:center}.scroll:before{content:"";width:48px;height:1px;background:var(--blue)}
-.intro{padding:110px 0 100px;background:radial-gradient(ellipse at 50% 0,#132342 0,transparent 60%),#080a12;text-align:center}.eyebrow{color:#6bcaff;font-size:.68rem;letter-spacing:.28em;text-transform:uppercase;font-weight:800}.intro h2{font:800 clamp(2rem,5vw,4.2rem)/1.08 Montserrat;letter-spacing:-.055em;max-width:900px;margin:22px auto}.intro h2 span{color:#69caff}.intro p{max-width:710px;margin:0 auto;color:var(--muted);line-height:1.9;font-size:1rem}
-.worlds{padding:70px 0 110px}.section-head{text-align:center;margin-bottom:38px}.section-head h2{font:800 clamp(1.8rem,4vw,3rem) Montserrat;margin:12px 0}.world-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}.world{min-height:210px;position:relative;padding:24px 19px;border:1px solid #ffffff20;background:linear-gradient(145deg,#151e31,#0b0f1b);overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end}.world:before{content:"";position:absolute;width:180px;height:180px;border-radius:50%;right:-90px;top:-95px;background:radial-gradient(circle,#0ea5ff66,transparent 68%)}.world:nth-child(even):before{background:radial-gradient(circle,#8b5cf666,transparent 68%)}.world small{color:#79ceff;letter-spacing:.2em;font-size:.61rem;font-weight:800}.world h3{font:800 1.1rem Montserrat;margin:8px 0}.world p{font-size:.8rem;line-height:1.55;color:#aebbd0;margin:0}
-.closing{padding:65px 0;border-top:1px solid var(--line);text-align:center;background:linear-gradient(110deg,#0b1221,#111027)}.closing strong{font:800 clamp(1.2rem,3vw,2.3rem) Montserrat;letter-spacing:.02em}.closing p{color:var(--muted);font-size:.82rem}
-footer{padding:24px 0;color:#78869e;font-size:.68rem;letter-spacing:.1em}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
-@media(max-width:900px){.world-grid{grid-template-columns:repeat(2,1fr)}.world:last-child{grid-column:span 2}.hero{min-height:760px;background-position:58% center}.hero:before{background:linear-gradient(90deg,#060914f2 0%,#060914b8 52%,#06091455 100%),linear-gradient(0deg,#080a12 0%,transparent 45%)}}
-@media(max-width:600px){header{height:64px}.links{gap:13px;font-size:.58rem}.logo{font-size:.85rem}.hero{height:90svh;min-height:720px;max-height:900px;background-position:57% center}.hero-content{padding-top:70px}h1{font-size:clamp(3.5rem,17vw,5.5rem)}.hero-copy{font-size:.91rem;max-width:340px}.side-label{display:none}.scroll{bottom:20px}.intro{padding:78px 0}.worlds{padding:58px 0 75px}.world-grid{gap:8px}.world{min-height:185px;padding:17px 14px}.world h3{font-size:.95rem}.world p{font-size:.74rem}}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#0B0B0F">
+  <meta name="description" content="Vértice Park — um universo de experiências imersivas, mundos extraordinários e aventuras que ultrapassam a imaginação.">
+  <title>VÉRTICE PARK — O Inimaginável Ganha Vida</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Montserrat:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilo.css">
 </head>
 <body>
-<header><div class="wrap nav"><a class="logo" href="#inicio">VÉRTICE<i>.</i></a><nav class="links"><a href="#visao">A visão</a><a href="#mundos">Os mundos</a><a href="#universo">O universo</a></nav></div></header>
-<main>
-<section class="hero" id="inicio"><div class="hero-content"><div class="overline">Uma nova dimensão de entretenimento</div><h1><span>VÉRTICE</span><span>PARK</span></h1><div class="subtitle">Bem-vindo ao futuro</div><p class="hero-copy">O mundo ainda não imaginou. A Vértice já está criando. Atravesse o portal e descubra um universo onde tecnologia, aventura e imaginação se encontram.</p><div class="actions"><a class="primary" href="#visao">Descubra o parque&nbsp; ↗</a><a class="secondary" href="#mundos">Explore os mundos</a></div></div><div class="side-label">O inimaginável ganha vida</div><a class="scroll" href="#visao">Role para descobrir</a></section>
-<section class="intro" id="visao"><div class="wrap"><div class="eyebrow">A experiência começa aqui</div><h2>Você não veio apenas para <span>visitar.</span><br>Veio para fazer parte.</h2><p>Vértice Park é um conceito de destino imersivo em que mundos físicos e digitais se conectam. Você atravessa portais, participa de missões, explora cenários extraordinários e ajuda a construir uma história que continua evoluindo.</p></div></section>
-<section class="worlds" id="mundos"><div class="wrap"><div class="section-head"><div class="eyebrow">Cinco territórios. Infinitas possibilidades.</div><h2>Conheça os mundos Vértice</h2></div><div class="world-grid">
-<article class="world"><small>01 / EXPLORAÇÃO</small><h3>Cosmos</h3><p>Galáxias, jornadas espaciais e descobertas além do conhecido.</p></article>
-<article class="world"><small>02 / INTELIGÊNCIA</small><h3>Intelligence</h3><p>IA, robótica, invenção e interação com sistemas inteligentes.</p></article>
-<article class="world"><small>03 / IMERSÃO</small><h3>Reality</h3><p>Portais, civilizações e ambientes que desafiam a imaginação.</p></article>
-<article class="world"><small>04 / PERCEPÇÃO</small><h3>Optics</h3><p>Luz, ilusão, holografia e experiências sensoriais.</p></article>
-<article class="world"><small>05 / ADRENALINA</small><h3>Adrenaline</h3><p>Desafios, arenas, velocidade e competição imersiva.</p></article>
-</div></div></section>
-<section class="closing" id="universo"><div class="wrap"><strong>O INIMAGINÁVEL GANHA VIDA.</strong><p>Este é o primeiro portal. Os próximos capítulos serão construídos mundo por mundo.</p></div></section>
-</main>
-<footer><div class="wrap foot"><span>VÉRTICE PARK · CONCEITO EM DESENVOLVIMENTO</span><span>VERSÃO 0.2 · DEZEMBRO 2026</span></div></footer>
-</body></html>
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="brand" href="#inicio" aria-label="Vértice Park, início">VÉRTICE<span>.</span></a>
+      <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="navegacao">MENU</button>
+      <nav class="nav-links" id="navegacao" data-nav aria-label="Navegação principal">
+        <a href="#visao">A visão</a><a href="#mundos">Os mundos</a><a href="#universo">O universo</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="hero" id="inicio" aria-labelledby="titulo-principal">
+      <div class="hero-orbit" aria-hidden="true"></div><div class="hero-grid" aria-hidden="true"></div>
+      <div class="hero-content">
+        <div class="kicker">Uma nova dimensão de entretenimento</div>
+        <h1 id="titulo-principal"><span>VÉRTICE</span><span>PARK</span></h1>
+        <div class="hero-subtitle">Bem-vindo ao futuro</div>
+        <p class="hero-copy">O mundo ainda não imaginou. A Vértice já está criando. Atravesse o portal e descubra um universo onde tecnologia, aventura e imaginação se encontram.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#visao">Descubra o parque <span aria-hidden="true">↗</span></a>
+          <a class="button button-ghost" href="#mundos">Explore os mundos</a>
+        </div>
+      </div>
+      <div class="hero-note" aria-hidden="true">O inimaginável ganha vida</div>
+      <a class="scroll-cue" href="#visao">Role para descobrir</a>
+    </section>
+    <section class="section manifesto" id="visao">
+      <div class="wrap reveal">
+        <div class="eyebrow">A experiência começa aqui</div>
+        <h2>Você não veio apenas para <span>visitar.</span><br>Veio para fazer parte.</h2>
+        <p>Vértice Park é um conceito de destino imersivo em que mundos físicos e digitais se conectam. Você atravessa portais, participa de missões, explora cenários extraordinários e ajuda a construir uma história que continua evoluindo.</p>
+      </div>
+    </section>
+    <section class="section worlds" id="mundos">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div class="eyebrow">Cinco territórios. Infinitas possibilidades.</div>
+          <h2>Conheça os mundos Vértice</h2>
+        </div>
+        <div class="world-grid">
+          <article class="world-card reveal"><div class="world-art" aria-hidden="true"></div><div class="world-symbol" aria-hidden="true">✧</div><div class="world-index">01 / EXPLORAÇÃO</div><h3>Vértice Cosmos</h3><p>Galáxias, jornadas espaciais e descobertas além do conhecido.</p><span class="world-link">Um universo a explorar ↗</span></article>
+          <article class="world-card reveal"><div class="world-art" aria-hidden="true"></div><div class="world-symbol" aria-hidden="true">⌘</div><div class="world-index">02 / INTELIGÊNCIA</div><h3>Vértice Intelligence</h3><p>IA, robótica, invenção e interação com sistemas inteligentes.</p><span class="world-link">O futuro pensa ↗</span></article>
+          <article class="world-card reveal"><div class="world-art" aria-hidden="true"></div><div class="world-symbol" aria-hidden="true">◎</div><div class="world-index">03 / IMERSÃO</div><h3>Vértice Reality</h3><p>Portais, civilizações e ambientes que desafiam a imaginação.</p><span class="world-link">Entre em outra realidade ↗</span></article>
+          <article class="world-card reveal"><div class="world-art" aria-hidden="true"></div><div class="world-symbol" aria-hidden="true">◉</div><div class="world-index">04 / PERCEPÇÃO</div><h3>Vértice Optics</h3><p>Luz, ilusão, holografia e experiências sensoriais.</p><span class="world-link">Veja além do visível ↗</span></article>
+          <article class="world-card reveal"><div class="world-art" aria-hidden="true"></div><div class="world-symbol" aria-hidden="true">↗</div><div class="world-index">05 / ADRENALINA</div><h3>Vértice Adrenaline</h3><p>Desafios, arenas, velocidade e competição imersiva.</p><span class="world-link">Supere seus limites ↗</span></article>
+        </div>
+      </div>
+    </section>
+    <section class="universe" id="universo">
+      <div class="wrap reveal">
+        <div class="eyebrow">O primeiro portal é apenas o começo</div>
+        <h2>O INIMAGINÁVEL<br>GANHA VIDA.</h2>
+        <p>Uma visão em construção. Um universo de possibilidades esperando para ser explorado.</p>
+        <a class="button button-primary" href="#inicio">Voltar ao portal <span aria-hidden="true">↑</span></a>
+      </div>
+    </section>
+  </main>
+  <footer class="footer"><div class="wrap footer-inner"><span>VÉRTICE PARK · CONCEITO EM DESENVOLVIMENTO</span><span>UM UNIVERSO EM CONSTRUÇÃO · 2026</span></div></footer>
+  <script src="js/experiencia.js" defer></script>
+</body>
+</html>
