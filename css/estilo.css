@@ -79,8 +79,8 @@ h1 span { display: block; background: linear-gradient(105deg,#FFFFFF 8%,#B5E8FF 
 .universe p { max-width: 640px; margin: 0 auto 28px; color: #B5C0D2; line-height: 1.8; }
 .footer { padding: 24px 0; color: #8290A7; font-size: .64rem; letter-spacing: .12em; }
 .footer-inner { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 15px; }
-.reveal { opacity: 0; transform: translateY(24px); transition: opacity .8s ease,transform .8s ease; }
-.reveal.is-visible { opacity: 1; transform: none; }
+.reveal { opacity: 1; transform: none; }\n.js .reveal { opacity: 0; transform: translateY(24px); transition: opacity .8s ease,transform .8s ease; }
+.js .reveal.is-visible { opacity: 1; transform: none; }
 @media (max-width: 1050px) { .world-grid { grid-template-columns: repeat(2,minmax(0,1fr)); } .world-card,.world-card:nth-child(4),.world-card:nth-child(5) { grid-column: auto; min-height: 340px; } .world-card:last-child { grid-column: 1 / -1; } }
 @media (max-width: 700px) {
   :root { --wrap: min(100% - 42px,560px); }
@@ -118,7 +118,7 @@ h1 span { display: block; background: linear-gradient(105deg,#FFFFFF 8%,#B5E8FF 
 }
 @media (prefers-reduced-motion: reduce) {
   *,*::before,*::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
-  .reveal { opacity: 1; transform: none; }
+  .js .reveal { opacity: 1; transform: none; }
 }
 
 
