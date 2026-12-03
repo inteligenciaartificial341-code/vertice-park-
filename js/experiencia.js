@@ -1,4 +1,4 @@
-(() => {
+(() => {\n  document.documentElement.classList.add('js');
   const toggle = document.querySelector('[data-menu-toggle]');
   const nav = document.querySelector('[data-nav]');
   const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
