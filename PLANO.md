@@ -1,40 +1,62 @@
 # PLANO — VÉRTICE PARK
-Versão: 0.1 · 03/12/2026
-Escopo: concluir e aprovar a primeira página antes de iniciar qualquer página interna.
+Versão 1.0 · 03/12/2026
+Documento operacional. A visão integral está no LIVRO-MESTRE.md. Este plano não substitui nem resume o Livro Mestre.
 
-## Direção aprovada
-Abertura cinematográfica de um parque futurista monumental, com portal dimensional, visitantes em escala humana, arquitetura iluminada em azul e violeta, atmosfera noturna e profundidade. Linguagem premium, imersiva e editorial. Paleta da marca: grafite #0B0B0F, azul #0EA5FF, violeta #8B5CF6, branco #FFFFFF e cinza #94A3B8.
+## Escopo desta fase
+Concluir somente a página inicial do livro digital do Vértice Park. Nenhuma página interna será iniciada até a aprovação explícita do responsável.
 
-## Etapas
-| Etapa | Situação | Rodadas | Pronto quando |
-|---|---|---:|---|
-| 1. Direção visual e plano da primeira página | Em aprovação | 0 | Escopo e critérios aprovados pelo responsável |
-| 2. Abertura cinematográfica | Pendente | 0 | Hero com imagem panorâmica forte, título monumental, contraste legível e CTA sem cobrir o portal |
-| 3. Manifesto e transição | Pendente | 0 | Texto com largura confortável no celular, ritmo de rolagem equilibrado e transição visual clara |
-| 4. Cinco mundos ilustrados | Pendente | 0 | Cinco cards com imagens/arte distintas, títulos e descrições legíveis; nenhuma imagem repetida |
-| 5. Encerramento e navegação | Pendente | 0 | Chamada final, navegação funcional e rodapé coerente |
-| 6. Revisão responsiva e ajustes | Pendente | 0 | Verificação em 390×844 e 1440×900, sem rolagem horizontal, cortes ou imagens quebradas |
-| 7. Aprovação da primeira página | Pendente | 0 | Responsável aprova a versão publicada; páginas internas continuam bloqueadas até essa aprovação |
+## Referências obrigatórias
+- Livro conceitual: [LIVRO-MESTRE.md](./LIVRO-MESTRE.md).
+- Kit de execução: [Kit-skills-site](https://github.com/inteligenciaartificial341-code/Kit-skills-site).
+- Regras do kit: seguir a ordem do MAPA.md e CLAUDE.md, incluindo planejamento, construção por etapa, revisão independente, testes responsivos e pré-publicação.
+- Limitação do ambiente: integração GitHub permite ler e atualizar arquivos, mas não executa automaticamente os agentes Claude Code, scripts ou Playwright locais do kit. Capturas reais serão necessárias para revisão visual final.
+
+## Etapas e critérios de pronto
+| # | Etapa | Estado | Pronto quando |
+|---|---|---|---|
+| 0 | Conferência documental | Concluída nesta revisão | Livro Mestre criado; PLANO alinhado; nomes e relações registrados; pendências explícitas |
+| 1 | Direção visual da home | Aguardando aprovação do responsável | Conceito visual, referências, composição, conteúdo e hierarquia aprovados |
+| 2 | Hero / portal monumental | Bloqueada até aprovação da etapa 1 | Imagem panorâmica de alta qualidade; portal legível; escala humana; título e CTA sem competir com a cena |
+| 3 | Manifesto e transição | Pendente | Mensagem fiel ao Livro Mestre; ritmo de rolagem equilibrado; leitura confortável no celular |
+| 4 | Cinco mundos | Pendente | Cosmos, Intelligence, Reality, Optics e Adrenaline apresentados com artes distintas e textos coerentes |
+| 5 | Encerramento e navegação | Pendente | Navegação funcional, chamada final e rodapé; conceito identificado como em desenvolvimento |
+| 6 | Revisão visual independente | Pendente | Revisor distinto do construtor; capturas 390×844 e 1440×900; problemas registrados e corrigidos; até 3 rodadas |
+| 7 | Pré-publicação | Pendente | Checklist de links, acessibilidade, SEO, segurança, peso e arquivos publicados |
+| 8 | Aprovação final da home | Pendente | Responsável inspeciona a versão publicada e aprova explicitamente; só então planejar próxima página |
+
+## Direção visual a validar
+- Cinematográfica, monumental e imersiva; não uma página genérica de tecnologia.
+- Portal dimensional como protagonista da abertura, com arquitetura futurista e escala humana.
+- Paleta Vértice: grafite #0B0B0F, azul #0EA5FF, violeta #8B5CF6, branco #FFFFFF e cinza #94A3B8.
+- Montserrat para títulos e Inter para textos.
+- Imagens ilustrativas devem ser distintas, coerentes com o Livro Mestre e identificadas como conceituais quando não representarem tecnologia/instalação existente.
+
+## Critérios técnicos e de qualidade
+- Mobile-first; testar 390×844 e 1440×900.
+- Sem rolagem horizontal, conteúdo cortado ou mídia quebrada.
+- Um H1, hierarquia semântica, texto real no HTML e alt descritivo.
+- Contraste mínimo de 4.5:1 para texto normal; alvos de toque confortáveis.
+- Respeitar prefers-reduced-motion.
+- Separar HTML, CSS e JavaScript; teto de 350 linhas por arquivo.
+- Otimizar imagens e fontes; evitar dependências desnecessárias.
+- Não usar imagens de referência sem licença/uso permitido; não inventar fontes ou demos técnicas.
+- Não apresentar o parque como construído ou atrações como operacionais.
+- Falha crítica/alta confirmada bloqueia publicação.
+
+## Controle de mudanças
+- Até 3 rodadas por etapa, conforme método do kit.
+- Construtor trabalha apenas na etapa e nos arquivos listados; revisor visual não edita.
+- Registrar resultado, falhas, correções e capturas no histórico de testes.
+- Decisões de negócio, fusões de conceitos, nomes e prioridades retornam ao responsável.
+- Ideias novas vão primeiro para LIVRO-MESTRE.md; depois são refletidas no plano se afetarem a etapa em execução.
 
 ## Arquivos previstos
-- `index.html`: estrutura semântica e conteúdo.
-- `css/estilo.css`: identidade visual, responsividade e movimento.
-- `js/experiencia.js`: interações leves e efeitos de rolagem.
-- `assets/`: imagens e ilustrações otimizadas em WebP/SVG.
+- index.html — estrutura e conteúdo da home.
+- css/estilo.css — identidade visual e responsividade.
+- js/experiencia.js — interações.
+- assets/ — imagens e ilustrações.
+- LIVRO-MESTRE.md — visão integral e memória conceitual.
+- PLANO.md — execução e aprovação por etapas.
 
-## Critérios globais
-- Mobile-first; controles com área de toque confortável.
-- Respeitar `prefers-reduced-motion`.
-- Texto real no HTML, um único H1 e hierarquia semântica.
-- Contraste mínimo de 4.5:1 para texto normal.
-- Cada arquivo de código com até 350 linhas.
-- Imagens com texto alternativo e peso otimizado.
-- Não apresentar o parque como empreendimento já construído: é um conceito em desenvolvimento.
-
-## Limites de validação
-A integração GitHub permite editar e verificar os arquivos do repositório, mas não executa o Playwright/agentes locais do kit nem tira capturas reais do navegador. A revisão visual final dependerá de capturas fornecidas pelo responsável ou de um ambiente de navegador de teste disponível.
-
-## Decisões registradas
-- Trabalhar somente na primeira página.
-- Não iniciar páginas dos mundos até a primeira página ser aprovada.
-- Usar o Kit-skills-site como referência de método, paleta, tipografia em camadas e revisão.
+## Gate atual
+**Documentação revisada; aguarda aprovação do responsável para iniciar a direção visual da home.**
