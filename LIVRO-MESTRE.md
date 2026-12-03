@@ -54,6 +54,7 @@ A lista abaixo reúne nomes e conceitos que surgiram nas conversas. São ideias 
 - **The Lost Kingdom** — mundo/reino perdido; narrativa e ambientação ainda pendentes.
 - **Ocean World / mundos oceânicos** — ambientes em que paredes e piso podem se transformar visualmente em oceano.
 - **Deep Universe** — exploração de universo profundo; compartilha recursos imersivos com Ocean World, mas mantém identidade própria.
+- **Vértice Solar** — conceito de experiência/área espacial já citado; pode se conectar à missão coletiva do Vértice Mission Control, mas seu escopo próprio ainda precisa ser detalhado.
 - **Jurassic Expedition** — expedição temática de dinossauros.
 - **Magic Kingdom** — experiência/território de fantasia.
 - **Mundo das Civilizações** — exploração de civilizações históricas.
