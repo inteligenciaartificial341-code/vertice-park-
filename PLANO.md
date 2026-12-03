@@ -15,10 +15,10 @@ Concluir somente a página inicial do livro digital do Vértice Park. Nenhuma p�
 | # | Etapa | Estado | Pronto quando |
 |---|---|---|---|
 | 0 | Conferência documental | Concluída nesta revisão | Livro Mestre criado; PLANO alinhado; nomes e relações registrados; pendências explícitas |
-| 1 | Direção visual da home | Aguardando aprovação do responsável | Conceito visual, referências, composição, conteúdo e hierarquia aprovados |
-| 2 | Hero / portal monumental | Bloqueada até aprovação da etapa 1 | Imagem panorâmica de alta qualidade; portal legível; escala humana; título e CTA sem competir com a cena |
-| 3 | Manifesto e transição | Pendente | Mensagem fiel ao Livro Mestre; ritmo de rolagem equilibrado; leitura confortável no celular |
-| 4 | Cinco mundos | Pendente | Cosmos, Intelligence, Reality, Optics e Adrenaline apresentados com artes distintas e textos coerentes |
+| 1 | Direção visual da home | Concluída | Direção cinematográfica aplicada; portal monumental existente tratado como cena central; paleta e hierarquia alinhadas ao Livro Mestre |
+| 2 | Hero / portal monumental | Implementação inicial concluída; revisão visual pendente | Cena panorâmica, camadas de luz, movimento sutil, escala humana, título e CTAs; falta validar em navegador real e ajustar com capturas |
+| 3 | Manifesto e transição | Implementada; revisão visual pendente | Mensagem fiel ao Livro Mestre; animação de entrada respeita movimento reduzido; validar ritmo e leitura no celular |
+| 4 | Cinco mundos | Implementada em estrutura inicial; revisão visual pendente | Cinco territórios apresentados com identidades cromáticas distintas; conferir composição e responsividade |
 | 5 | Encerramento e navegação | Pendente | Navegação funcional, chamada final e rodapé; conceito identificado como em desenvolvimento |
 | 6 | Revisão visual independente | Pendente | Revisor distinto do construtor; capturas 390×844 e 1440×900; problemas registrados e corrigidos; até 3 rodadas |
 | 7 | Pré-publicação | Pendente | Checklist de links, acessibilidade, SEO, segurança, peso e arquivos publicados |
@@ -59,4 +59,4 @@ Concluir somente a página inicial do livro digital do Vértice Park. Nenhuma p�
 - PLANO.md — execução e aprovação por etapas.
 
 ## Gate atual
-**Documentação revisada; aguarda aprovação do responsável para iniciar a direção visual da home.**
+**Primeira implementação da home concluída no GitHub; aguarda revisão visual em navegador real e aprovação do responsável. Nenhuma página interna foi iniciada.**
