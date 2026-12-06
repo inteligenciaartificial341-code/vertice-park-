@@ -169,3 +169,25 @@ h1 span { display: block; background: linear-gradient(105deg,#FFFFFF 8%,#B5E8FF 
  .world-card:last-child { min-height:300px; }
  .world-art img { object-position:center 38%; }
 }
+
+
+/* Ajuste da home — cinco mundos alinhados em uma única faixa no desktop */
+@media (min-width: 1101px) {
+  .world-grid { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; }
+  .world-card, .world-card:nth-child(4), .world-card:nth-child(5) {
+    grid-column: auto; min-height: 430px; padding: 22px 17px;
+  }
+  .world-card h3 { font-size: clamp(.92rem, 1.05vw, 1.12rem); line-height: 1.25; }
+  .world-card p { font-size: .76rem; line-height: 1.6; }
+  .world-card .world-link { font-size: .55rem; letter-spacing: .1em; }
+}
+@media (min-width: 701px) and (max-width: 1100px) {
+  .world-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .world-card, .world-card:nth-child(4), .world-card:nth-child(5) { grid-column: auto; min-height: 390px; }
+  .world-card:last-child { grid-column: 2 / span 1; }
+}
+@media (max-width: 700px) {
+  .world-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .world-card, .world-card:nth-child(4), .world-card:nth-child(5) { grid-column: auto; }
+  .world-card:last-child { grid-column: 1 / -1; }
+}
