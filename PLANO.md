@@ -67,3 +67,12 @@ Concluir somente a página inicial do livro digital do Vértice Park. Nenhuma p�
 
 ## Gate atual
 **Home em construção avançada: portal, manifesto, cinco mundos com artes conceituais próprias, encerramento, CSS responsivo e interações JavaScript publicados. Aguarda revisão visual em navegador real e aprovação do responsável. Nenhuma página interna foi iniciada.**
+
+## Histórico da rodada 03 — 10/12/2026
+- Home refeita a partir do mockup aprovado pelo responsável: hero com o vídeo animado do portal (barra de menu gravada no vídeo removida por recorte; o botão "Explore os mundos" do vídeo virou área clicável alinhada em qualquer tela).
+- Trilha sonora licenciada fornecida pelo responsável (`assets/media/trilha.mp3`), tocando em loop a 32% do volume com fade; liberada pelo portal de entrada "Entrar no universo" (navegadores bloqueiam som automático) e controlável no botão de som do topo.
+- Cinco mundos, seis atrações do portal, quatro eventos e quatro itens do ecossistema digital usando os WebP do kit de 45 imagens (`assets/img` original, `assets/thumb` 640px).
+- Cada card abre uma página imersiva em tela cheia (sobreposição com endereço próprio, ex. `#mundo/cosmos`), sem recarregar a página — por isso a música não para. Textos baseados no Livro Mestre; aviso de conceito em todas.
+- Botão "Comprar ingressos" do mockup trocado por "Ingressos", que informa que não há venda (evita promessa comercial).
+- SVGs antigos preservados em `assets/`, não usados mais na home.
+- Pendências do responsável: imagem "Vértice Nexus" mostra um núcleo/globo, mas o Livro Mestre define Nexus como montanha-russa; Vértice Quantum e Quantum Lab não constam no Livro Mestre (imagens não usadas); distribuição das atrações por mundo é proposta a validar.

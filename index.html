@@ -4,72 +4,107 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
   <meta name="theme-color" content="#0B0B0F">
-  <meta name="description" content="Vértice Park — um universo de experiências imersivas, mundos extraordinários e aventuras que ultrapassam a imaginação.">
-  <title>VÉRTICE PARK — O Inimaginável Ganha Vida</title>
-  <link rel="preload" href="assets/portal.svg" as="image" type="image/svg+xml">
+  <meta name="description" content="Vértice Park — cinco mundos, infinitas possibilidades. Conceito de parque imersivo em desenvolvimento.">
+  <title>VÉRTICE PARK — Cinco Mundos. Infinitas Possibilidades.</title>
+  <link rel="preload" href="assets/media/portal-poster.webp" as="image">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Montserrat:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@600;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/estilo.css">
+  <link rel="stylesheet" href="css/secoes.css">
 </head>
 <body>
-  <header class="site-header">
-    <div class="wrap nav">
-      <a class="brand" href="#inicio" aria-label="Vértice Park, início">VÉRTICE<span>.</span></a>
-      <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="navegacao">MENU</button>
-      <nav class="nav-links" id="navegacao" data-nav aria-label="Navegação principal">
-        <a href="#visao">A visão</a><a href="#mundos">Os mundos</a><a href="#universo">O universo</a>
-      </nav>
+  <!-- Portal de entrada: o clique libera a trilha sonora (navegadores bloqueiam som automático). -->
+  <div class="gate" data-gate role="dialog" aria-modal="true" aria-labelledby="gate-titulo">
+    <div class="gate-inner">
+      <p class="gate-kicker">Bem-vindo ao futuro</p>
+      <h2 id="gate-titulo" class="gate-logo">VÉRTICE<span>PARK</span></h2>
+      <button class="btn btn-glow" type="button" data-gate-enter>Entrar no universo <span aria-hidden="true">→</span></button>
+      <button class="gate-mute" type="button" data-gate-silent>Entrar sem som</button>
+      <p class="gate-note">Experiência com trilha sonora · conceito em desenvolvimento</p>
+    </div>
+  </div>
+
+  <header class="topo">
+    <a class="marca" href="#inicio" aria-label="Vértice Park, início">VÉRTICE<span>PARK</span></a>
+    <nav class="menu" id="menu" data-nav aria-label="Navegação principal">
+      <a href="#inicio" class="is-active">Início</a>
+      <a href="#mundos">Mundos</a>
+      <a href="#atracoes">Atrações</a>
+      <a href="#eventos">Eventos</a>
+      <a href="#digital">Ecossistema digital</a>
+      <a href="#sobre">Sobre</a>
+    </nav>
+    <div class="topo-acoes">
+      <button class="som" type="button" data-sound aria-pressed="false" aria-label="Ativar trilha sonora">
+        <span class="som-barras" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+      </button>
+      <a class="btn btn-ingresso" href="#info/ingressos">Ingressos</a>
+      <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="menu">Menu</button>
     </div>
   </header>
+
   <main>
     <section class="hero" id="inicio" aria-labelledby="titulo-principal">
-      <div class="hero-orbit" aria-hidden="true"></div><div class="hero-grid" aria-hidden="true"></div>
-      <div class="hero-content">
-        <div class="kicker">Uma nova dimensão de entretenimento</div>
-        <h1 id="titulo-principal"><span>VÉRTICE</span><span>PARK</span></h1>
-        <div class="hero-subtitle">Bem-vindo ao futuro</div>
-        <p class="hero-copy">O mundo ainda não imaginou. A Vértice já está criando. Atravesse o portal e descubra um universo onde tecnologia, aventura e imaginação se encontram.</p>
-        <div class="hero-actions">
-          <a class="button button-primary" href="#visao">Descubra o parque <span aria-hidden="true">↗</span></a>
-          <a class="button button-ghost" href="#mundos">Explore os mundos</a>
-        </div>
+      <div class="hero-stage">
+        <video class="hero-video" data-hero-video autoplay muted loop playsinline preload="auto" poster="assets/media/portal-poster.webp" aria-hidden="true">
+          <source src="assets/media/portal.mp4" type="video/mp4">
+        </video>
+        <a class="hotspot" href="#mundos" aria-label="Explore os mundos"></a>
       </div>
-      <div class="hero-note" aria-hidden="true">O inimaginável ganha vida</div>
-      <a class="scroll-cue" href="#visao">Role para descobrir</a>
+      <h1 id="titulo-principal" class="sr-only">Vértice Park — cinco mundos, infinitas possibilidades</h1>
     </section>
-    <section class="section manifesto" id="visao">
-      <div class="wrap reveal">
-        <div class="eyebrow">A experiência começa aqui</div>
-        <h2>Você não veio apenas para <span>visitar.</span><br>Veio para fazer parte.</h2>
-        <p>Vértice Park é um conceito de destino imersivo em que mundos físicos e digitais se conectam. Você atravessa portais, participa de missões, explora cenários extraordinários e ajuda a construir uma história que continua evoluindo.</p>
+
+    <section class="secao mundos" id="mundos" aria-labelledby="mundos-titulo">
+      <h2 id="mundos-titulo" class="sr-only">Os cinco mundos</h2>
+      <div class="mundos-faixa">
+        <a class="mundo" href="#mundo/cosmos" style="--c:#0EA5FF"><img src="assets/thumb/cosmos.webp" alt="" width="640" height="360"><span class="mundo-rotulo"><small>Vértice</small>Cosmos</span><span class="mundo-cta">Conheça o mundo <b aria-hidden="true">→</b></span></a>
+        <a class="mundo" href="#mundo/intelligence" style="--c:#38BDF8"><img src="assets/thumb/intelligence.webp" alt="" width="640" height="360"><span class="mundo-rotulo"><small>Vértice</small>Intelligence</span><span class="mundo-cta">Conheça o mundo <b aria-hidden="true">→</b></span></a>
+        <a class="mundo" href="#mundo/reality" style="--c:#8B5CF6"><img src="assets/thumb/reality.webp" alt="" width="640" height="360"><span class="mundo-rotulo"><small>Vértice</small>Reality</span><span class="mundo-cta">Conheça o mundo <b aria-hidden="true">→</b></span></a>
+        <a class="mundo" href="#mundo/optics" style="--c:#C084FC"><img src="assets/thumb/optics.webp" alt="" width="640" height="360"><span class="mundo-rotulo"><small>Vértice</small>Optics</span><span class="mundo-cta">Conheça o mundo <b aria-hidden="true">→</b></span></a>
+        <a class="mundo" href="#mundo/adrenaline" style="--c:#F97316"><img src="assets/thumb/adrenaline.webp" alt="" width="640" height="360"><span class="mundo-rotulo"><small>Vértice</small>Adrenaline</span><span class="mundo-cta">Conheça o mundo <b aria-hidden="true">→</b></span></a>
       </div>
     </section>
-    <section class="section worlds" id="mundos">
-      <div class="wrap">
-        <div class="section-heading reveal">
-          <div class="eyebrow">Cinco territórios. Infinitas possibilidades.</div>
-          <h2>Conheça os mundos Vértice</h2>
-        </div>
-        <div class="world-grid">
-          <article class="world-card reveal"><div class="world-art"><img src="assets/mundo-cosmos.svg" alt="Arte conceitual de uma jornada espacial com planeta luminoso e horizonte cósmico" loading="lazy"></div><div class="world-index">01 / EXPLORAÇÃO</div><h3>Vértice Cosmos</h3><p>Exploração espacial, planetas, galáxias e fenômenos do universo.</p><span class="world-link">Um universo a explorar ↗</span></article>
-          <article class="world-card reveal"><div class="world-art"><img src="assets/mundo-intelligence.svg" alt="Arte conceitual de uma inteligência central conectada a uma rede de sistemas" loading="lazy"></div><div class="world-index">02 / INTELIGÊNCIA</div><h3>Vértice Intelligence</h3><p>Inteligência artificial, robótica, invenção e sistemas que respondem ao visitante.</p><span class="world-link">O futuro pensa ↗</span></article>
-          <article class="world-card reveal"><div class="world-art"><img src="assets/mundo-reality.svg" alt="Arte conceitual de um portal para uma realidade imersiva" loading="lazy"></div><div class="world-index">03 / IMERSÃO</div><h3>Vértice Reality</h3><p>Mundos digitais, portais e ambientes híbridos que conectam o físico ao virtual.</p><span class="world-link">Entre em outra realidade ↗</span></article>
-          <article class="world-card reveal"><div class="world-art"><img src="assets/mundo-optics.svg" alt="Arte conceitual de luz, refração e formas holográficas" loading="lazy"></div><div class="world-index">04 / PERCEPÇÃO</div><h3>Vértice Optics</h3><p>Luz, ilusões ópticas, reflexos, holografia e percepção sensorial.</p><span class="world-link">Veja além do visível ↗</span></article>
-          <article class="world-card reveal"><div class="world-art"><img src="assets/mundo-adrenaline.svg" alt="Arte conceitual de uma arena futurista de desafios e competição" loading="lazy"></div><div class="world-index">05 / ADRENALINA</div><h3>Vértice Adrenaline</h3><p>Ação, velocidade, desafios físicos e competições imersivas.</p><span class="world-link">Supere seus limites ↗</span></article>
-        </div>
+
+    <section class="secao paineis" aria-label="Atrações, eventos e ecossistema digital">
+      <div class="painel-bloco" id="atracoes">
+        <header class="bloco-topo">
+          <h2><span aria-hidden="true">☆</span> Atrações do portal</h2>
+          <p>Viva a dinâmica do Vértice</p>
+        </header>
+        <div class="grade grade-3" data-grid="atracao"></div>
+      </div>
+      <div class="painel-bloco" id="eventos">
+        <header class="bloco-topo">
+          <h2><span aria-hidden="true">◷</span> Eventos e ecossistema digital</h2>
+          <p>Eventos exclusivos, experiências e conexão total</p>
+        </header>
+        <div class="grade grade-4" data-grid="evento"></div>
+        <div class="grade grade-4" id="digital" data-grid="digital"></div>
       </div>
     </section>
-    <section class="universe" id="universo">
-      <div class="wrap reveal">
-        <div class="eyebrow">O primeiro portal é apenas o começo</div>
-        <h2>O INIMAGINÁVEL<br>GANHA VIDA.</h2>
-        <p>Uma visão em construção. Um universo de possibilidades esperando para ser explorado.</p>
-        <a class="button button-primary" href="#inicio">Voltar ao portal <span aria-hidden="true">↑</span></a>
-      </div>
+
+    <section class="secao sobre" id="sobre" aria-labelledby="sobre-titulo">
+      <p class="eyebrow">A experiência começa aqui</p>
+      <h2 id="sobre-titulo">Você não veio apenas para <em>visitar.</em><br>Veio para fazer parte.</h2>
+      <p>Vértice Park é um conceito de destino imersivo em que mundos físicos e digitais se conectam. Você atravessa portais, participa de missões, explora cenários extraordinários e ajuda a construir uma história que continua evoluindo entre uma visita e outra.</p>
     </section>
   </main>
-  <footer class="footer"><div class="wrap footer-inner"><span>VÉRTICE PARK · CONCEITO EM DESENVOLVIMENTO</span><span>UM UNIVERSO EM CONSTRUÇÃO · 2026</span></div></footer>
+
+  <footer class="rodape">
+    <p class="rodape-lema">Entre. Explore. Viva o extraordinário.</p>
+    <p class="rodape-nota">VÉRTICE PARK · Conceito em desenvolvimento · Imagens ilustrativas · 2026</p>
+  </footer>
+
+  <!-- Página imersiva (mundos, atrações e eventos). Preenchida por js/experiencia.js. -->
+  <div class="imersao" data-panel role="dialog" aria-modal="true" aria-labelledby="imersao-titulo" hidden>
+    <div class="imersao-fundo" data-panel-bg aria-hidden="true"></div>
+    <button class="imersao-fechar" type="button" data-panel-close>Voltar ao portal <span aria-hidden="true">✕</span></button>
+    <article class="imersao-conteudo" data-panel-body tabindex="-1"></article>
+  </div>
+
+  <audio data-music src="assets/media/trilha.mp3" loop preload="none"></audio>
+  <script src="js/conteudo.js" defer></script>
   <script src="js/experiencia.js" defer></script>
 </body>
 </html>
