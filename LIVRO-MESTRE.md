@@ -1,5 +1,5 @@
 # LIVRO MESTRE — VÉRTICE PARK
-Versão 1.1 · 04/12/2026
+Versão 1.2 · 10/12/2026 (v1.1 de 04/12/2026 preservada; acréscimos na seção 13)
 Status do projeto: conceito em desenvolvimento; este documento preserva a visão e orienta a futura construção do site. Não significa que o parque físico ou suas atrações já existam.
 
 ## 1. Identidade e promessa
@@ -183,6 +183,38 @@ A ordem e o conteúdo de cada página serão planejados e aprovados antes de sua
 - Engenharia e especificações técnicas da Vértice Nexus; mecanismo da Infinity Tower; sistema de voo do Flight of the Future; formato técnico do Black Hole.
 - Validação de nomes, marcas, direitos autorais e disponibilidade comercial.
 - Priorização por fases de implantação.
+- Distribuição definitiva das atrações pelos cinco mundos (ver seção 13); recomendações registradas não são decisões oficiais.
+- Imagem conceitual própria da Vértice Nexus (montanha-russa), ainda não produzida.
 
 ### Regra de preservação
 Quando uma ideia nova surgir, adicioná-la ao Livro Mestre com data e status, sem apagar ideias anteriores. Se houver conflito ou possível duplicação, registrar a relação e deixar a decisão pendente em vez de fundir silenciosamente.
+
+## 13. Atualizações aprovadas pelo responsável — 10/12/2026
+Esta seção acrescenta definições sem apagar as anteriores. Cada item indica o que foi **aprovado** e o que continua **pendente**.
+
+### 13.1 Vértice Nexus — esclarecimento de imagem
+- **Aprovado (reafirmado):** o conceito oficial é o da seção 4.2 — montanha-russa futurista de alta intensidade, com portais monumentais, túneis de LED azul e violeta e estruturas tecnológicas.
+- **Aprovado:** a imagem `VERTICE_NEXUS_Nucleo_de_Conexao.webp` (pavilhão com globo holográfico) **não representa** a Vértice Nexus e não deve ser usada como sua capa.
+- **Recomendação, pendente de validação:** associação ao mundo Vértice Adrenaline.
+- **Pendente:** produção de imagem conceitual própria da montanha-russa.
+
+### 13.2 Vértice Quantum — novo conceito aprovado para desenvolvimento
+- **Aprovado:** experiência imersiva de física quântica, átomos, partículas, energia, dimensões e fenômenos invisíveis. Imagem aprovada: `VERTICE_QUANTUM_Experiencia_Imersiva.webp`.
+- **Recomendação, pendente de validação:** mundo Vértice Cosmos.
+
+### 13.3 Vértice Quantum Lab — novo conceito aprovado para desenvolvimento
+- **Aprovado:** laboratório interativo de física quântica, partículas, neurociência e tecnologias experimentais. Imagem aprovada: `VERTICE_QUANTUM_LAB_Laboratorio_Quantico.webp`.
+- **Recomendação, pendente de validação:** mundo Vértice Intelligence.
+- **Relação a observar:** Vértice Quantum (experiência imersiva) e Vértice Quantum Lab (laboratório interativo) são conceitos distintos da mesma família temática; não fundir.
+
+### 13.4 Distribuição das atrações pelos mundos
+- **Pendente:** a distribuição definitiva não foi aprovada. Associações propostas anteriormente no site (rodada 03) **não** são decisões oficiais.
+- **Aprovado — identidades que não podem ser misturadas nem duplicadas:**
+  - **Vértice Arena:** núcleo de arenas e jogos presenciais.
+  - **Robot Arena:** experiência especializada dentro ou associada à família Vértice Arena.
+  - **Real Steel:** experiência independente de combate esportivo entre robôs.
+  - **Tactical Mission:** missão estratégica em equipe.
+- **Orientação de implementação:** no site, cada atração é apresentada por identidade própria. Onde a associação a um mundo não estiver aprovada, ela aparece como "pendente de validação"; onde houver apenas recomendação, aparece como "recomendado — pendente de validação".
+
+### 13.5 Imagens ainda sem conceito no Livro Mestre
+- `VERTICE_INNOVATION_LAB_Laboratorio_de_Inovacao.webp` (Vértice Innovation Lab): imagem existe no kit, mas o conceito não foi definido. **Pendente:** definição pelo responsável; não usada no site até lá.

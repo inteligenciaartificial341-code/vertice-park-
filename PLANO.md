@@ -76,3 +76,10 @@ Concluir somente a página inicial do livro digital do Vértice Park. Nenhuma p�
 - Botão "Comprar ingressos" do mockup trocado por "Ingressos", que informa que não há venda (evita promessa comercial).
 - SVGs antigos preservados em `assets/`, não usados mais na home.
 - Pendências do responsável: imagem "Vértice Nexus" mostra um núcleo/globo, mas o Livro Mestre define Nexus como montanha-russa; Vértice Quantum e Quantum Lab não constam no Livro Mestre (imagens não usadas); distribuição das atrações por mundo é proposta a validar.
+
+## Histórico da rodada 04 — 10/12/2026
+- Aplicadas as definições do responsável: Nexus sem a imagem do pavilhão/globo (card e página com arte provisória "imagem em produção"); Vértice Quantum e Quantum Lab incluídos como conceitos aprovados; distribuição de atrações por mundo tratada como pendente.
+- Páginas dos mundos não listam mais atrações como se fossem definitivas. Só aparecem, em "Em estudo para este mundo", as recomendações explícitas (Quantum → Cosmos, Quantum Lab → Intelligence, Nexus → Adrenaline), marcadas como pendentes de validação.
+- 14 atrações por identidade própria: Vértice Arena, Robot Arena (associada à família Arena), Real Steel (independente), Tactical Mission, Vértice Fighters, Avatar Expedition, Deep Universe, Infinity Corridor, Human 2.0, Dream Factory, Vértice Genesis, Vértice Quantum, Vértice Quantum Lab e Vértice Nexus. Cada uma informa "mundo: pendente de validação" ou "recomendado — pendente".
+- Livro Mestre atualizado para v1.2 (seção 13), preservando as definições anteriores.
+- Otimização de peso: 40 imagens de 14,6 MB para 6,2 MB (versões grandes de 1280 px, ~160 KB, carregadas só ao abrir uma página) + miniaturas de 560 px (~45 KB); vídeo de 1,5 MB para 570 KB (desktop) e 410 KB (celular); trilha de 3,7 MB para 2,2 MB (AAC 96 kbps, carregada só após o clique de entrada). A abertura da home passou a carregar cerca de 2 MB, incluindo vídeo, poster e miniaturas visíveis.

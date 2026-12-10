@@ -5,7 +5,7 @@
   const $ = (s, el = document) => el.querySelector(s);
   const $$ = (s, el = document) => [...el.querySelectorAll(s)];
   const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const { mundos, blocos, img } = window.VERTICE;
+  const { mundos, atracoes, blocos, img } = window.VERTICE;
 
   /* ---------- Trilha sonora ---------- */
   const VOLUME = 0.32; // volume confortável: presente, sem dominar a experiência
@@ -64,11 +64,14 @@
   const playVideo = () => { if (!reduceMotion) video.play().catch(() => {}); };
 
   /* ---------- Cards de atrações, eventos e digital ---------- */
+  const card = (href, nome, foto, alt) => foto
+    ? `<a class="card" href="${href}"><img src="assets/thumb/${foto}.webp" alt="${alt}" loading="lazy" width="560" height="315"><span>${nome}</span></a>`
+    : `<a class="card card-sem-foto" href="${href}"><i aria-hidden="true"></i><em>Imagem em produção</em><span>${nome}</span></a>`;
   $$('[data-grid]').forEach(grid => {
     const tipo = grid.dataset.grid;
-    grid.innerHTML = blocos[tipo].map(([id, nome, foto, , alt]) =>
-      `<a class="card" href="#${tipo}/${id}"><img src="assets/thumb/${foto}.webp" alt="${alt}" loading="lazy" width="640" height="360"><span>${nome}</span></a>`
-    ).join('');
+    grid.innerHTML = tipo === 'atracao'
+      ? atracoes.map(a => card(`#atracao/${a.id}`, a.nome, a.foto, a.alt)).join('')
+      : blocos[tipo].map(([id, nome, foto, , alt]) => card(`#${tipo}/${id}`, nome, foto, alt)).join('');
   });
 
   /* ---------- Menu ---------- */
@@ -118,9 +121,8 @@
       <div class="im-corpo">
         <div class="im-texto"><div><h3>O que é este mundo</h3><p>${m.intro}</p></div>
           <div><h3>Como seria a sua jornada</h3><p>${m.jornada}</p></div></div>
-        <section class="im-secao"><h3>O que você encontra aqui</h3>
-          <ul class="im-itens">${m.itens.map(([n, t]) => `<li><strong>${n}</strong><span>${t}</span></li>`).join('')}</ul></section>
-        ${galeria(m.galeria)}
+        ${emEstudo(m)}
+        ${m.galeria.length > 1 ? galeria(m.galeria) : ''}
         <nav class="im-nav" aria-label="Outros mundos">
           <a class="btn" href="#mundo/${prev.id}" data-replace>← Vértice ${prev.nome}</a>
           <a class="btn" href="#mundo/${next.id}" data-replace>Vértice ${next.nome} →</a></nav>
@@ -128,7 +130,38 @@
       </div>`;
   };
 
-  const rotulos = { atracao: 'Atração do portal', evento: 'Evento', digital: 'Ecossistema digital' };
+  // Atrações com recomendação de mundo: aparecem no mundo, sempre marcadas como pendentes.
+  const emEstudo = m => {
+    const lista = atracoes.filter(a => a.mundo === m.id);
+    if (!lista.length) return '';
+    return `<section class="im-secao"><h3>Em estudo para este mundo</h3>
+      <p class="im-pendente">Recomendação do projeto, ainda pendente de validação. A distribuição definitiva das atrações não foi aprovada.</p>
+      <ul class="im-itens">${lista.map(a => `<li><strong><a href="#atracao/${a.id}">${a.nome}</a></strong><span>${a.texto}</span></li>`).join('')}</ul></section>`;
+  };
+  const nomeMundo = id => `Vértice ${mundos.find(x => x.id === id).nome}`;
+
+  const viewAtracao = a => {
+    const fotos = a.galeria || (a.foto ? [[a.foto, a.nome]] : []);
+    const local = a.mundo
+      ? `Mundo recomendado: <a href="#mundo/${a.mundo}">${nomeMundo(a.mundo)}</a> — <strong>pendente de validação</strong>.`
+      : 'Associação a um mundo: <strong>pendente de validação</strong>.';
+    const rel = a.relacao ? `<p class="im-relacao">${a.relacao[1]} <a href="#atracao/${a.relacao[0]}">Ver ${atracoes.find(x => x.id === a.relacao[0]).nome} →</a></p>` : '';
+    const hero = a.foto
+      ? `<img data-im-foto src="${img(a.foto)}" alt="${esc(a.alt)}">`
+      : '<div class="im-arte" aria-hidden="true"><i></i><i></i><i></i></div>';
+    return `
+    <header class="im-hero">${hero}
+      <div class="im-titulo"><span class="im-tag">Atração do portal</span><h2 id="imersao-titulo">${a.nome}</h2>
+        ${a.foto ? '' : '<p>Imagem conceitual em produção</p>'}</div></header>
+    <div class="im-corpo">
+      <div class="im-texto"><div><h3>O que é</h3><p>${a.texto}</p>${rel}</div>
+        <div><h3>Onde fica</h3><p>${local}</p></div></div>
+      ${fotos.length > 1 ? galeria(fotos) : ''}
+      ${aviso}
+    </div>`;
+  };
+
+  const rotulos = { evento: 'Evento', digital: 'Ecossistema digital' };
   const viewBloco = (tipo, [, nome, foto, texto, alt, extras = []]) => `
     <header class="im-hero"><img data-im-foto src="${img(foto)}" alt="${esc(alt)}">
       <div class="im-titulo"><span class="im-tag">${rotulos[tipo]}</span><h2 id="imersao-titulo">${nome}</h2></div></header>
@@ -147,6 +180,10 @@
   const parse = hash => {
     const [tipo, id] = hash.replace('#', '').split('/');
     if (tipo === 'mundo') { const m = mundos.find(x => x.id === id); return m && { html: viewMundo(m), cor: m.cor, foto: img(m.capa) }; }
+    if (tipo === 'atracao') {
+      const a = atracoes.find(x => x.id === id);
+      return a && { html: viewAtracao(a), foto: a.foto ? img(a.foto) : 'assets/media/portal-poster.webp', cor: a.mundo ? mundos.find(x => x.id === a.mundo).cor : null };
+    }
     if (blocos[tipo]) { const b = blocos[tipo].find(x => x[0] === id); return b && { html: viewBloco(tipo, b), foto: img(b[2]) }; }
     if (tipo === 'info' && id === 'ingressos') return { html: viewIngressos(), foto: 'assets/media/portal-poster.webp' };
     return null;
@@ -191,6 +228,7 @@
     const foto = e.target.closest('[data-foto]');
     if (foto) {
       const hero = $('[data-im-foto]', body);
+      if (!hero) return;
       hero.src = img(foto.dataset.foto);
       hero.alt = foto.dataset.alt;
       $$('[data-foto]', body).forEach(b => b.setAttribute('aria-current', String(b === foto)));

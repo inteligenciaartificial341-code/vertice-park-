@@ -48,6 +48,7 @@
     <section class="hero" id="inicio" aria-labelledby="titulo-principal">
       <div class="hero-stage">
         <video class="hero-video" data-hero-video autoplay muted loop playsinline preload="auto" poster="assets/media/portal-poster.webp" aria-hidden="true">
+          <source src="assets/media/portal-mobile.mp4" type="video/mp4" media="(max-width: 700px)">
           <source src="assets/media/portal.mp4" type="video/mp4">
         </video>
         <a class="hotspot" href="#mundos" aria-label="Explore os mundos"></a>
@@ -58,11 +59,11 @@
     <section class="secao mundos" id="mundos" aria-labelledby="mundos-titulo">
       <h2 id="mundos-titulo" class="sr-only">Os cinco mundos</h2>
       <div class="mundos-faixa">
-        <a class="mundo" href="#mundo/cosmos" style="--c:#0EA5FF"><img src="assets/thumb/cosmos.webp" alt="" width="640" height="360"><span class="mundo-rotulo"><small>Vértice</small>Cosmos</span><span class="mundo-cta">Conheça o mundo <b aria-hidden="true">→</b></span></a>
-        <a class="mundo" href="#mundo/intelligence" style="--c:#38BDF8"><img src="assets/thumb/intelligence.webp" alt="" width="640" height="360"><span class="mundo-rotulo"><small>Vértice</small>Intelligence</span><span class="mundo-cta">Conheça o mundo <b aria-hidden="true">→</b></span></a>
-        <a class="mundo" href="#mundo/reality" style="--c:#8B5CF6"><img src="assets/thumb/reality.webp" alt="" width="640" height="360"><span class="mundo-rotulo"><small>Vértice</small>Reality</span><span class="mundo-cta">Conheça o mundo <b aria-hidden="true">→</b></span></a>
-        <a class="mundo" href="#mundo/optics" style="--c:#C084FC"><img src="assets/thumb/optics.webp" alt="" width="640" height="360"><span class="mundo-rotulo"><small>Vértice</small>Optics</span><span class="mundo-cta">Conheça o mundo <b aria-hidden="true">→</b></span></a>
-        <a class="mundo" href="#mundo/adrenaline" style="--c:#F97316"><img src="assets/thumb/adrenaline.webp" alt="" width="640" height="360"><span class="mundo-rotulo"><small>Vértice</small>Adrenaline</span><span class="mundo-cta">Conheça o mundo <b aria-hidden="true">→</b></span></a>
+        <a class="mundo" href="#mundo/cosmos" style="--c:#0EA5FF"><img src="assets/thumb/cosmos.webp" alt="" width="560" height="315"><span class="mundo-rotulo"><small>Vértice</small>Cosmos</span><span class="mundo-cta">Conheça o mundo <b aria-hidden="true">→</b></span></a>
+        <a class="mundo" href="#mundo/intelligence" style="--c:#38BDF8"><img src="assets/thumb/intelligence.webp" alt="" width="560" height="315"><span class="mundo-rotulo"><small>Vértice</small>Intelligence</span><span class="mundo-cta">Conheça o mundo <b aria-hidden="true">→</b></span></a>
+        <a class="mundo" href="#mundo/reality" style="--c:#8B5CF6"><img src="assets/thumb/reality.webp" alt="" width="560" height="315"><span class="mundo-rotulo"><small>Vértice</small>Reality</span><span class="mundo-cta">Conheça o mundo <b aria-hidden="true">→</b></span></a>
+        <a class="mundo" href="#mundo/optics" style="--c:#C084FC"><img src="assets/thumb/optics.webp" alt="" width="560" height="315"><span class="mundo-rotulo"><small>Vértice</small>Optics</span><span class="mundo-cta">Conheça o mundo <b aria-hidden="true">→</b></span></a>
+        <a class="mundo" href="#mundo/adrenaline" style="--c:#F97316"><img src="assets/thumb/adrenaline.webp" alt="" width="560" height="315"><span class="mundo-rotulo"><small>Vértice</small>Adrenaline</span><span class="mundo-cta">Conheça o mundo <b aria-hidden="true">→</b></span></a>
       </div>
     </section>
 
@@ -72,7 +73,7 @@
           <h2><span aria-hidden="true">☆</span> Atrações do portal</h2>
           <p>Viva a dinâmica do Vértice</p>
         </header>
-        <div class="grade grade-3" data-grid="atracao"></div>
+        <div class="grade grade-atracoes" data-grid="atracao"></div>
       </div>
       <div class="painel-bloco" id="eventos">
         <header class="bloco-topo">
@@ -103,7 +104,7 @@
     <article class="imersao-conteudo" data-panel-body tabindex="-1"></article>
   </div>
 
-  <audio data-music src="assets/media/trilha.mp3" loop preload="none"></audio>
+  <audio data-music src="assets/media/trilha.m4a" loop preload="none"></audio>
   <script src="js/conteudo.js" defer></script>
   <script src="js/experiencia.js" defer></script>
 </body>
