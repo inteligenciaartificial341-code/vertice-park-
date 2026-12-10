@@ -2,10 +2,11 @@
 <html lang="pt-BR">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#0B0B0F">
   <meta name="description" content="Vértice Park — cinco mundos, infinitas possibilidades. Conceito de parque imersivo em desenvolvimento.">
   <title>VÉRTICE PARK — Cinco Mundos. Infinitas Possibilidades.</title>
+  <meta name="claude:search" content="Home imersiva do Vértice Park, conceito de parque temático futurista: vídeo animado do portal de entrada, trilha sonora e cards clicáveis. O visitante escolhe entre cinco mundos (Cosmos, Intelligence, Reality, Optics, Adrenaline), atrações, eventos e ecossistema digital, e cada um abre uma página imersiva com descrição e galeria. Visual noturno em azul e violeta neon.">
   <link rel="preload" href="assets/media/portal-poster.webp" as="image">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -39,7 +40,7 @@
       <button class="som" type="button" data-sound aria-pressed="false" aria-label="Ativar trilha sonora">
         <span class="som-barras" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
       </button>
-      <a class="btn btn-ingresso" href="#info/ingressos">Ingressos</a>
+      <a class="btn btn-ingresso" href="#info-ingressos">Ingressos</a>
       <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="menu">Menu</button>
     </div>
   </header>
@@ -59,11 +60,11 @@
     <section class="secao mundos" id="mundos" aria-labelledby="mundos-titulo">
       <h2 id="mundos-titulo" class="sr-only">Os cinco mundos</h2>
       <div class="mundos-faixa">
-        <a class="mundo" href="#mundo/cosmos" style="--c:#0EA5FF"><img src="assets/thumb/cosmos.webp" alt="" width="560" height="315"><span class="mundo-rotulo"><small>Vértice</small>Cosmos</span><span class="mundo-cta">Conheça o mundo <b aria-hidden="true">→</b></span></a>
-        <a class="mundo" href="#mundo/intelligence" style="--c:#38BDF8"><img src="assets/thumb/intelligence.webp" alt="" width="560" height="315"><span class="mundo-rotulo"><small>Vértice</small>Intelligence</span><span class="mundo-cta">Conheça o mundo <b aria-hidden="true">→</b></span></a>
-        <a class="mundo" href="#mundo/reality" style="--c:#8B5CF6"><img src="assets/thumb/reality.webp" alt="" width="560" height="315"><span class="mundo-rotulo"><small>Vértice</small>Reality</span><span class="mundo-cta">Conheça o mundo <b aria-hidden="true">→</b></span></a>
-        <a class="mundo" href="#mundo/optics" style="--c:#C084FC"><img src="assets/thumb/optics.webp" alt="" width="560" height="315"><span class="mundo-rotulo"><small>Vértice</small>Optics</span><span class="mundo-cta">Conheça o mundo <b aria-hidden="true">→</b></span></a>
-        <a class="mundo" href="#mundo/adrenaline" style="--c:#F97316"><img src="assets/thumb/adrenaline.webp" alt="" width="560" height="315"><span class="mundo-rotulo"><small>Vértice</small>Adrenaline</span><span class="mundo-cta">Conheça o mundo <b aria-hidden="true">→</b></span></a>
+        <a class="mundo" href="#mundo-cosmos" style="--c:#0EA5FF"><img src="assets/thumb/cosmos.webp" alt="" width="560" height="315"><span class="mundo-rotulo"><small>Vértice</small>Cosmos</span><span class="mundo-cta">Conheça o mundo <b aria-hidden="true">→</b></span></a>
+        <a class="mundo" href="#mundo-intelligence" style="--c:#38BDF8"><img src="assets/thumb/intelligence.webp" alt="" width="560" height="315"><span class="mundo-rotulo"><small>Vértice</small>Intelligence</span><span class="mundo-cta">Conheça o mundo <b aria-hidden="true">→</b></span></a>
+        <a class="mundo" href="#mundo-reality" style="--c:#8B5CF6"><img src="assets/thumb/reality.webp" alt="" width="560" height="315"><span class="mundo-rotulo"><small>Vértice</small>Reality</span><span class="mundo-cta">Conheça o mundo <b aria-hidden="true">→</b></span></a>
+        <a class="mundo" href="#mundo-optics" style="--c:#C084FC"><img src="assets/thumb/optics.webp" alt="" width="560" height="315"><span class="mundo-rotulo"><small>Vértice</small>Optics</span><span class="mundo-cta">Conheça o mundo <b aria-hidden="true">→</b></span></a>
+        <a class="mundo" href="#mundo-adrenaline" style="--c:#F97316"><img src="assets/thumb/adrenaline.webp" alt="" width="560" height="315"><span class="mundo-rotulo"><small>Vértice</small>Adrenaline</span><span class="mundo-cta">Conheça o mundo <b aria-hidden="true">→</b></span></a>
       </div>
     </section>
 
@@ -104,7 +105,7 @@
     <article class="imersao-conteudo" data-panel-body tabindex="-1"></article>
   </div>
 
-  <audio data-music src="assets/media/trilha.m4a" loop preload="none"></audio>
+  <audio data-music src="assets/media/trilha.mp3" loop preload="none"></audio>
   <script src="js/conteudo.js" defer></script>
   <script src="js/experiencia.js" defer></script>
 </body>

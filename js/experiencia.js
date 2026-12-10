@@ -70,8 +70,8 @@
   $$('[data-grid]').forEach(grid => {
     const tipo = grid.dataset.grid;
     grid.innerHTML = tipo === 'atracao'
-      ? atracoes.map(a => card(`#atracao/${a.id}`, a.nome, a.foto, a.alt)).join('')
-      : blocos[tipo].map(([id, nome, foto, , alt]) => card(`#${tipo}/${id}`, nome, foto, alt)).join('');
+      ? atracoes.map(a => card(`#atracao-${a.id}`, a.nome, a.foto, a.alt)).join('')
+      : blocos[tipo].map(([id, nome, foto, , alt]) => card(`#${tipo}-${id}`, nome, foto, alt)).join('');
   });
 
   /* ---------- Menu ---------- */
@@ -124,8 +124,8 @@
         ${emEstudo(m)}
         ${m.galeria.length > 1 ? galeria(m.galeria) : ''}
         <nav class="im-nav" aria-label="Outros mundos">
-          <a class="btn" href="#mundo/${prev.id}" data-replace>← Vértice ${prev.nome}</a>
-          <a class="btn" href="#mundo/${next.id}" data-replace>Vértice ${next.nome} →</a></nav>
+          <a class="btn" href="#mundo-${prev.id}" data-replace>← Vértice ${prev.nome}</a>
+          <a class="btn" href="#mundo-${next.id}" data-replace>Vértice ${next.nome} →</a></nav>
         ${aviso}
       </div>`;
   };
@@ -136,16 +136,16 @@
     if (!lista.length) return '';
     return `<section class="im-secao"><h3>Em estudo para este mundo</h3>
       <p class="im-pendente">Recomendação do projeto, ainda pendente de validação. A distribuição definitiva das atrações não foi aprovada.</p>
-      <ul class="im-itens">${lista.map(a => `<li><strong><a href="#atracao/${a.id}">${a.nome}</a></strong><span>${a.texto}</span></li>`).join('')}</ul></section>`;
+      <ul class="im-itens">${lista.map(a => `<li><strong><a href="#atracao-${a.id}">${a.nome}</a></strong><span>${a.texto}</span></li>`).join('')}</ul></section>`;
   };
   const nomeMundo = id => `Vértice ${mundos.find(x => x.id === id).nome}`;
 
   const viewAtracao = a => {
     const fotos = a.galeria || (a.foto ? [[a.foto, a.nome]] : []);
     const local = a.mundo
-      ? `Mundo recomendado: <a href="#mundo/${a.mundo}">${nomeMundo(a.mundo)}</a> — <strong>pendente de validação</strong>.`
+      ? `Mundo recomendado: <a href="#mundo-${a.mundo}">${nomeMundo(a.mundo)}</a> — <strong>pendente de validação</strong>.`
       : 'Associação a um mundo: <strong>pendente de validação</strong>.';
-    const rel = a.relacao ? `<p class="im-relacao">${a.relacao[1]} <a href="#atracao/${a.relacao[0]}">Ver ${atracoes.find(x => x.id === a.relacao[0]).nome} →</a></p>` : '';
+    const rel = a.relacao ? `<p class="im-relacao">${a.relacao[1]} <a href="#atracao-${a.relacao[0]}">Ver ${atracoes.find(x => x.id === a.relacao[0]).nome} →</a></p>` : '';
     const hero = a.foto
       ? `<img data-im-foto src="${img(a.foto)}" alt="${esc(a.alt)}">`
       : '<div class="im-arte" aria-hidden="true"><i></i><i></i><i></i></div>';
@@ -178,7 +178,8 @@
       <p>O Vértice Park está em fase de concepção. Não existem ingressos, preços ou datas de abertura definidos. Quando houver, esta será a porta de entrada oficial.</p></div></div>${aviso}</div>`;
 
   const parse = hash => {
-    const [tipo, id] = hash.replace('#', '').split('/');
+    // Endereços no formato #tipo-id (ex.: #mundo-cosmos, #atracao-robot-arena).
+    const [, tipo, id] = hash.match(/^#(mundo|atracao|evento|digital|info)-(.+)$/) || [];
     if (tipo === 'mundo') { const m = mundos.find(x => x.id === id); return m && { html: viewMundo(m), cor: m.cor, foto: img(m.capa) }; }
     if (tipo === 'atracao') {
       const a = atracoes.find(x => x.id === id);
