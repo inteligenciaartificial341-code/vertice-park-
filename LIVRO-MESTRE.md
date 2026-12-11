@@ -218,3 +218,75 @@ Esta seção acrescenta definições sem apagar as anteriores. Cada item indica 
 
 ### 13.5 Imagens ainda sem conceito no Livro Mestre
 - `VERTICE_INNOVATION_LAB_Laboratorio_de_Inovacao.webp` (Vértice Innovation Lab): imagem existe no kit, mas o conceito não foi definido. **Pendente:** definição pelo responsável; não usada no site até lá.
+
+## 14. Anotações de direção do responsável — 11/12/2026 (pendentes de validação)
+Registro do que foi descrito pelo responsável em áudio. **Nada desta seção é decisão aprovada.** Cada item indica o que está pendente. As definições das seções anteriores foram preservadas; onde há conflito, os dois textos ficam registrados até decisão.
+
+### 14.1 Estrutura geral
+- Os cinco mundos contêm as atrações. A organização proposta é: mundo → atração → experiências internas (arenas, missões, salas).
+- Pendente: confirmar o mundo de cada atração citada abaixo.
+
+### 14.2 Vértice Adrenaline
+- **Vértice Arena:** aba ou área dentro do mundo Adrenaline, com arenas de jogos presenciais.
+  - Dentro dela, segundo a descrição: Robot Arena, Real Steel, Tactical Mission, Vértice Fighters e Vértice Mission (missões com personagens).
+  - **Conflito a decidir:** a seção 13.4 define Real Steel como experiência independente. Esta anotação a coloca dentro da Arena. Pendente.
+  - **Conflito a decidir:** a seção 4.1 trata Vértice Mission como missão em equipe; a seção 4.4 e o site a tratam como ecossistema digital. Pendente.
+- **Vértice Nexus (montanha-russa externa):** conceito da seção 13.1 mantido. A imagem atual da mulher em montanha-russa, usada como capa do mundo Adrenaline, pertence ao Nexus. Pendente: imagem própria do Nexus e nova capa do mundo.
+- **Montanha-russa interna (nome a definir):** percurso indoor cujas paredes simulam um buraco negro. Sobe, desce sem pressa para dar alguns minutos de aventura e simula a realidade se desfazendo.
+  - Pendente: confirmar se é a mesma atração da seção 4.2 (Black Hole), que lá está listada em Cosmos.
+- **Indoor "Infinity Tower" (simulador de voo):** descrito na seção 14.3.
+  - Conflito a decidir: a seção 4.2 define Infinity Tower como atração vertical. A descrição nova é um simulador de voo. Os dois textos ficam registrados até decisão.
+
+### 14.3 Simulador de voo e foguete (nome do brinquedo a definir)
+- Grupo sentado em círculo, cercado por telas LED que mostram em tempo real o que acontece no trajeto.
+- Sequência descrita:
+  1. Sobrevoo de maravilhas do mundo (ex.: pirâmides do Egito, Lençóis, Coliseu), em que o visitante vê o céu e a terra como quem nunca voou de avião.
+  2. Subida para o espaço externo.
+  3. Navegação pelo sistema solar, como um foguete.
+- Pendente: lista final das maravilhas e nome do brinquedo.
+- Atenção de conteúdo: ao exibir monumentos reais, a seção 10 exige distinguir o que é conhecimento verificado do que é hipótese. Nenhuma capacidade técnica deve ser atribuída à atração sem verificação.
+
+### 14.4 Vértice Cosmos
+- **Deep Universe:** experiência em realidade aumentada do universo visto da Terra (planetas, nebulosas, meteoros e fenômenos cósmicos), como se o visitante estivesse lá.
+  - Pendente: a imagem de entrada do Deep Universe no kit mostra um aquário e ambientação oceânica, o que não corresponde à descrição espacial. Confirmar qual imagem representa a atração.
+- **Vértice Quantum:** conceito aprovado (seção 13.2). Mundo recomendado: Cosmos, pendente de validação.
+
+### 14.5 Vértice Intelligence
+- **Human 2.0:** indicado pelo responsável como atração deste mundo. Validação final pendente.
+- **Vértice Quantum Lab:** conceito aprovado (seção 13.3). Mundo recomendado: Intelligence, pendente de validação.
+  - Pendente: o áudio cita "o Vértice Quantum, o Vértice Quantum Lab" logo após Human 2.0, sem indicar o mundo. Confirmar se a citação é uma indicação ou só a lista de atrações.
+
+### 14.6 Vértice Reality
+- **Dream Factory (cidade de fantasia):** cidade de fantasia em realidade aumentada, com fadas, monstros e magia, em que o visitante está dentro da cena.
+  - **Conflito a decidir:** a seção 4.3 descreve Dream Factory como fábrica em que o visitante cria o próprio universo visual. A descrição nova é de cenário de fantasia. Pendente.
+
+### 14.7 Mundo citado como "Opus" no áudio
+- **Future Day (cidade futurística):** cidade que não para; robôs de companhia, robôs passeando, carros voadores e tecnologia em todo lugar.
+  - Pendente: o áudio diz "vértice Opus". Provavelmente é Vértice Optics. Confirmar.
+  - **Conflito a decidir:** a seção 4.4 trata Future Day como evento. Aqui ele aparece como área física de um mundo. Pendente.
+- **Vértice Spectacular:** dentro do Future Day, como parte da cidade, com shows de drones, luzes e projeções.
+
+### 14.8 Eventos e ecossistema digital
+- **Vértice Summit:** reservado a B2B, com público de empresários e investidores. Apresentação por hologramas que conversam com a plateia e terminam mostrando o futuro.
+- **Vértice Experience:** apresentação de abertura ao público, conduzida pelo personagem **Apollo**, que mostra o Vértice Genesis (o começo de tudo).
+  - Pendente: criar a ficha do personagem Apollo e definir o mundo do Vértice Genesis.
+- **Vértice Companion:** auxiliar virtual que acompanha o visitante na realidade virtual e no aplicativo, conversa com ele e indica onde fica cada coisa. Não é o mesmo que Guardians of Vértice (seção 4.3).
+- **Mapa 3D e Tour Virtual:** recursos do aplicativo. Permitem reconhecer todo o parque antes da visita, para o visitante não se perder ao chegar.
+
+### 14.9 Imagens a produzir
+- Vértice Nexus (montanha-russa externa).
+- Simulador de voo / Infinity Tower (indoor).
+- Montanha-russa interna do buraco negro.
+- Apollo (personagem), se for usado em imagem.
+- Confirmar as imagens já existentes do Deep Universe e do Future Day antes de usar no site.
+
+### 14.10 Pontos para o responsável confirmar
+1. Real Steel e Vértice Mission: dentro da Vértice Arena ou independentes (conflito com 13.4 e 4.1)?
+2. "Opus" é Vértice Optics?
+3. Future Day é evento (4.4) ou área de um mundo?
+4. Nome do simulador de voo; ele é o Infinity Tower?
+5. Black Hole é a montanha-russa interna de Adrenaline ou a experiência de Cosmos (4.2)?
+6. Dream Factory: cenário de fantasia em realidade aumentada (novo) ou criação do visitante (4.3)?
+7. Deep Universe: experiência espacial (novo) ou ambientação oceânica (imagem atual)?
+8. Ficha do personagem Apollo.
+9. Mundo do Vértice Genesis e do Vértice Mission.
